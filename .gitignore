@@ -1,0 +1,19 @@
+#Archivo de configuración appsettings 
+*appsettings.json
+
+# Visual Studio and VSCode directories
+PanaderiaSanJuan/.vs/
+PanaderiaSanJuan/.vscode/
+PanaderiaSanJuan/.config/
+PanaderiaSanJuan/.idea/
+.idea/
+.vs/
+.vscode/
+.config/
+.DS_store 
+
+# Ignore build output
+PanaderiaSanJuan/bin/
+PanaderiaSanJuan/obj/
+bin/
+obj/
